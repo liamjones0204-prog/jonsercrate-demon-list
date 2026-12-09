@@ -34,7 +34,7 @@
       "id": "7dc271ef-8ecb-4a0b-b4ab-9ca8b4290bc9",
       "category": "main",
       "name": "Clubstep",
-      "rank": 3,
+      "rank": 4,
       "creator": "RobTop",
       "verifier": "CJ4280PC",
       "video": "https://drive.google.com/file/d/1SKySM-bgJfoBu7_w6LdQiuDajCK7nUGN/view",
@@ -62,6 +62,16 @@
     },
     {
       "id": "8e539785-c58c-4ef7-8cc2-be6b2f75893a",
+      "category": "main",
+      "name": "Thinking Space LJ",
+      "rank": 1,
+      "creator": "LJ4280PC",
+      "verifier": "LJ4280PC",
+      "video": "https://drive.google.com/drive/recent?dmr=1&ec=wgc-drive-%5Bmodule%5D-goto",
+      "description": "There is no space to think."
+    },
+    {
+      "id": "dd310ae4-d25d-46e3-b941-dcea1834ef17",
       "category": "main",
       "name": "Thinking Space LJ",
       "rank": 1,
